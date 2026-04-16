@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lightboard - Collaborative Drawing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="canvas"></canvas>
+  
+  <div class="toolbar">
+    <div class="toolbar-group">
+      <label for="colorPicker">Color:</label>
+      <input type="color" id="colorPicker" value="#000000">
+    </div>
+    
+    <div class="toolbar-group">
+      <label for="brushSize">Size:</label>
+      <input type="range" id="brushSize" min="1" max="50" value="3">
+      <span id="sizeValue">3</span>
+    </div>
+    
+    <button id="clearBtn">Clear Canvas</button>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "name": "realtime-lightboard",
+  "version": "1.0.0",
+  "description": "Minimal real-time collaborative drawing application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "drawing",
+    "socket.io",
+    "real-time",
+    "collaborative"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.6.1"
+  }
+}
